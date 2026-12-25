@@ -1,7 +1,8 @@
 # Capital Budgeting: Net Present Value(NPV) and Profitability Index(PI) Evaluator (SGD)
     #### Video Demo:
     #### Description:
-    You may wonder if a project is worth investing in, which can be answered with this program! This is a corporate finance tool written in Python,and it evaluates capital allocation decisions in Singapore dollars (S$). Applying the time value of money, the program discounts projected annual cash inflow at the firm's weighted average cost of capital (WACC) hurdle rates, and then outputs three valuation metrics:
+    You may wonder if a project is worth investing in, which can be answered with this program! 
+    This is a corporate finance tool written in Python,and it evaluates capital allocation decisions in Singapore dollars (S$). Applying the time value of money, the program discounts projected annual cash inflow at the firm's weighted average cost of capital (WACC) hurdle rates, and then outputs three valuation metrics:
 
     'NPV' states the profit left over after subtracting the starting cost, measuring dollar value added to the firm
 
